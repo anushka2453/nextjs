@@ -1,0 +1,14 @@
+.container {
+  padding: 40px;
+  text-align: center;
+}
+
+.title {
+  font-size: 2rem;
+  margin-bottom: 20px;
+}
+
+.text {
+  font-size: 1.1rem;
+  color: gray;
+}
